@@ -48,7 +48,7 @@ _Summary: The total combined value of all cryptocurrencies will probably go up t
 
 ## What should I buy?
 
-In the crypto race, the winner can change over time. Here's who winning now. The three top currencies I am investing in are the three with the most market capitalization:
+In the crypto race, the winner can change over time. The three top currencies I am investing in are the three with the most market capitalization. Here's who winning now:
 
 - Bitcoin (**BTC**) - The oldest and most popular cryptocurrency. I guess this will end up at around $30k-$50k/coin, making it STILL a great bet, even at 10k per coin. It also most likely to "fork", meaning people who own BTC may suddenly become owners of new kinds of currency, for free. But those forks add risk, as well.
 
@@ -57,8 +57,6 @@ In the crypto race, the winner can change over time. Here's who winning now. The
 - Litecoin (**LTC**) - The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
 
 _Summary: The most popular currencies are BTC, ETH, and LTC._
-
-Basics:
 
 ## How do I get some?
 
