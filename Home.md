@@ -126,9 +126,7 @@ If you want to get in on this cryptocurrency thing, I say don't procrastinate! S
 
 I'm writing this disclaimer because the risk of loss is real. I lost cryptocurrency when MtGox crashed and burned and when Cryptsy was hacked and shut down. Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond you control.
 
-So: This material is for informational purposes only. It is NOT legal or financial advice.
-
-This site contains my personal opinions, which are the basis for my own personal investments. While I have tried to make these opinions as accurate as possible, I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. Do your own research. Don't risk money you can't afford to lose. Investing in anything is risky.
+So: This material is for informational purposes only. It is NOT legal or financial advice. It's just a summary of why I decided to buy bitcoin, what it is, and HOW to buy some. In other words, my personal opinions and experiences. While I have tried to make these opinions as accurate as possible, I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. Do your own research. Don't risk money you can't afford to lose. Investing in anything is risky.
 
 I don't make any guarantee or other promise as to any results you will get from buying cryptocurrency or using Coinbase. I disclaim any and all liability in the event any of my information, commentary, analysis, opinions, advice and/or recommendations prove to be inaccurate, incomplete or unreliable, or result in any investment or other losses.
 
