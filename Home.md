@@ -48,13 +48,13 @@ _Summary: The total combined value of all cryptocurrencies will probably go up t
 
 ## What should I buy?
 
-The "most popular" can change. The three top currencies I am investing in are the three with the most market capitalization:
+In the crypto race, the winner can change over time. Here's who winning now. The three top currencies I am investing in are the three with the most market capitalization:
 
-- Bitcoin (**BTC**) - The most popular cryptocurrency. I guess this will end up at around $30k-$50k/coin, making it STILL a great bet, even at 10k per coin. It will probably end up at triple or more its current value. It also likely to "fork", meaning people who own BTC may suddenly become owners of new kinds of currency, for free.
+- Bitcoin (**BTC**) - The oldest and most popular cryptocurrency. I guess this will end up at around $30k-$50k/coin, making it STILL a great bet, even at 10k per coin. It also most likely to "fork", meaning people who own BTC may suddenly become owners of new kinds of currency, for free. But those forks add risk, as well.
 
-- Ethereum (**ETH**) - A newer, high tech cryptocurrency that is currently in second place but that could end up in first place. it ha slots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it the most upside of any coin.
+- Ethereum (**ETH**) - A newer, high tech cryptocurrency that is currently in second place but that could end up in first place. It has lots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it the most upside of any coin. It could become the first place runner in the future.
 
-- Litecoin (**LTC**) - The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains.
+- Litecoin (**LTC**) - The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
 
 _Summary: The most popular currencies are BTC, ETH, and LTC._
 
