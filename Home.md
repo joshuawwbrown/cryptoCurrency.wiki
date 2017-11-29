@@ -115,7 +115,7 @@ What I currently do:
 
 - I take some portion of what I would put in savings and put it into cryptocurrency instead. How much YOU put in depends on how much risk YOU want to take. (Because there's always risk in ANY investment, no matter how good it is).
 
-- When you buy, buy can make it a repeat buy. I used this to set up a weekly auto purchase. I think the best way to do it is to set up a weekly recurring buy (even if the amount is only $10 or $20 of each currency).
+- When you buy, you can then make it a repeat buy. I used this to set up a weekly auto purchase. I think the best way to do it is to set up a weekly recurring buy (even if the amount is only $10 or $20 of each currency).
 
 - I'm not selling my crypto coins, just hanging on to them for the next several years, so this is super long-term savings.
 
