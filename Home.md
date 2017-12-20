@@ -105,9 +105,10 @@ I figure out what my budget is: $50, $100, $1000? More? Now I split them between
 
 | Coin | Allocation |
 | --- | --- |
-| **Bitcoin (BTC)** | 25% |
-| **Ethereum (ETH)*** | 50% |
-| **LiteCoin (LTC)** | 25% |
+| **Bitcoin (BTC)** | 20% |
+| **Ethereum (ETH)*** | 30% |
+| **Bitcon Cash (BCC)** | 30% |
+| **LiteCoin (LTC)** | 20% |
 
 What I currently do:
 
