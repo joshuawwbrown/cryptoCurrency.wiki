@@ -10,7 +10,7 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 - Unlike PayPal, most cryptocurrencies are not controlled by a particular company-—they are controlled by everyone, with the rules for each currency declared in advance. Thousands of "miners" around the world participate in encrypting data to enable the transactions, but no individual miner can change or fake a transaction.
 
-- Every single cryptocurrency transaction is recorded, permanently and publicly in a giant public ledger called the "**Block Chain**"--but there is privacy because the owner of each “account” is anonymous. This provides a new combination of anonymity and transparency that banks don't offer. Everyone can see ALL the transactions, even if they don't know who those transactions are for.
+- Every single cryptocurrency transaction is recorded, permanently and publicly in a giant public ledger called the "**Block Chain**"--but there is privacy because the owner of each “account” is anonymous. This provides a new combination of anonymity and transparency that banks don't offer. Everyone can see ALL the transactions, even if they don't know who those transactions are for. The block chain is a permanent record of every transaction, ever.
 
 ## Why is it valuable
 
@@ -54,13 +54,15 @@ In the crypto race, the winner can change over time. The three top currencies I 
 
 - Ethereum (**ETH**) - A newer, high tech cryptocurrency that is currently in second place but that could end up in first place. It has lots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it the most upside of any coin. It could become the first place runner in the future.
 
+- Bitcoin Cash (**BCC**) - A higher tech version of bitcoin. This was created by "forking" the existing bitcoin block chain. It possible that BCC could even displace ETH or BTC as the front-runner in crypto-currency. it can't do everything that ETH can, but it can handle a lot more transactions than BTC. It was just added to Coinbase, resulting in a huge spike in adoption and a corresponding increase in its value.
+
 - Litecoin (**LTC**) - The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
 
-_Summary: The most popular currencies are BTC, ETH, and LTC._
+_Summary: The most popular currencies are BTC, ETH, BCC, and LTC._
 
 ## How do I get some?
 
-Ok, first and foremost: You do NOT have to "mine" bitcoin or any other currency. Mining is _a lot_ more work, and it's slow and requires some technical understanding. It's for nerds. So if you are new to all this, don't even worry about it--you can get the same return on your money just by buying some. There are plenty of guides on the topic of mining if you decide to get into it later.
+Ok, first and foremost: **You do NOT have to "mine" bitcoin or any other currency.** Mining is _a lot_ more work, and it's slow and requires some technical understanding. It's for nerds. So if you are new to all this, don't even worry about it--you can get the same return on your money just by buying some. There are plenty of guides on the topic of mining if you decide to get into it later.
 
 _Summary: If you want some cryptocurrency, you just buy it._
 
@@ -124,7 +126,7 @@ If you want to get in on this cryptocurrency thing, don't procrastinate! Stock-m
 
 ## Disclaimer
 
-The risk of loss is real. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down. Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control!
+The risk of loss is real. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down. Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control! 
 
 This material is for informational purposes only. It is NOT legal or financial advice. It's just a summary of why I decided to buy cryptocurrency, what it is, and HOW to buy some. I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. I don't make any guarantee or other promise as to any results you will get from buying cryptocurrency or using Coinbase. I disclaim any and all liability in the event any of my information, commentary, analysis, opinions, advice and/or recommendations prove to be inaccurate, incomplete or unreliable, or result in any investment or other losses.
 
