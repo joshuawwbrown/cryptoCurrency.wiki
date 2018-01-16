@@ -4,7 +4,7 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 ## What is it?
 
-- **BitCoin** (BTC) is the most famous Cryptocurrency, but there are others, too. The top ten are currently worth over $250 Billion (USD) (as of Nov 2017)
+- **BitCoin** (BTC) is the most famous Cryptocurrency, but there are others, too. The top ten are currently worth over $350 Billion (USD) (as of Jan 2018)
 
 - Each cryptocurrency is digital cash--similar to PayPal or the Visa or Mastercard network—but instead of being controlled by a country or bank, it’s controlled democratically. Through a complicated process, the "miners" who provide the encryption receive a small fee for each transaction they help process.
 
@@ -30,7 +30,7 @@ _Summary: cryptocurrencies are like PayPal, or like stocks or bonds that you tra
 
 - There is globally over 100 Trillion USD in "semi liquid" wealth:, i.e. gold, silver, savings bonds, etc
 
-- Negative economic events seem to make people to trust government backed currency or the stock market just a little less, and a few people move a little of their cash, US savings bonds, gold, yuan, euro into cryptocurrencies. They are not trying to "make money"--just store it, like a savings account.
+- Negative economic events make people question government backed currency or the stock market just a little, and a few people move a little of their USD, US savings bonds, gold, Yuan, Euro into cryptocurrencies. They are not trying to "make money"--just store it, like a savings account.
 
 - Some people also invest in cryptocurrencies because of the excitement and potential upside (speculation). New services that allow people to purchase, trade, or speculate on cryptocurrencies are launching regularly. So far these people have driven much of the market.
 
