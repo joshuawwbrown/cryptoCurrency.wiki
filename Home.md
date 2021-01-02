@@ -18,7 +18,7 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 - Cryptocurrency can be used like gold or silver or savings bonds, to store wealth.
 
-- Because it is new and growing, cryptocurrency has a much higher change of increasing in value in the next 2 years than precious metals.
+- Because it is new and growing, cryptocurrency has a much higher chance of increasing in value in the next 2 years than precious metals.
 
 - You can buy, sell, and trade cryptocurrency online just like stocks or options. Buying BitCoin is about as easy as transferring money from your checking to your savings account.
 
