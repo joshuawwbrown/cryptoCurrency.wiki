@@ -38,7 +38,7 @@ _Summary: cryptocurrencies are like PayPal, or like stocks or bonds that you tra
 
 - It doesn't matter what you or I think of cryptocurrency, or even if it's a good or bad idea--if people _think_ its a good place to store some of their wealth, some of them will. It's easier to get and store than gold and silver, and (currently) appears to offer much higher potential returns.
 
-- My best well researched guess is that these factors (savings and speculation) will increase the value of the total cryptocurrency market to $2-$3 Trillion in the next 2 years. This money will come from some of the money that would otherwise be invested into savings accounts, bonds, precious metals, the stock market, etc. That total investment won't be spread out evenly--most of it will be concentrated in the most popular currencies.
+- My best well researched guess is that these factors (savings and speculation) will increase the value of the total cryptocurrency market to $1 Trillion in the next 2 years. This money will come from some of the money that would otherwise be invested into savings accounts, bonds, precious metals, the stock market, etc. That total investment won't be spread out evenly--most of it will be concentrated in the most popular currencies.
 
 - It could go up even more as it becomes even more useful, but this is a conservative view based _just_ on people buying cryptocurrency as "savings". Gold and silver account for over 7% of "stored wealth". Its very plausible that 2% of the world's wealth will be stored in cryptocurrency in the next few years,
 
