@@ -44,7 +44,7 @@ _Summary: cryptocurrencies are like PayPal, or like stocks or bonds that you tra
 
 Betting on this "savings" effect is my **totally boring speculation**. Unlike Dollars or Euros, we know pretty accurately how many "coins" will be available for each of the major existing cryptocurrencies in 24 months. By dividing the projected total market cap by the projected distribution and future number of each type of coin, I can make some ballpark guesses about the future prices of the major cryptocurrencies.
 
-_Summary: The total combined value of all cryptocurrencies will probably go up to 2 or 3 trillion USD as people use them to stash some of their savings. Even though BitCoin has already gone up a lot, you probably haven't missed out! It's plausible for it to go up more--as much as 5x more!_
+_Summary: The total combined value of all cryptocurrencies will probably eventually go up to 2 USD as people use them to stash some of their savings. Even though BitCoin has already gone up a lot, you probably haven't missed out! It's plausible for it to go up more--as much as 2x more! Other currencies have much more room to grow._
 
 ## What should I buy?
 
