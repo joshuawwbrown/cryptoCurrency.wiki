@@ -34,7 +34,7 @@ _Summary: cryptocurrencies are like PayPal, or like stocks or bonds that you tra
 
 - Some people also invest in cryptocurrencies because of the excitement and potential upside (speculation). New services that allow people to purchase, trade, or speculate on cryptocurrencies are launching regularly. So far these people have driven much of the market.
 
-- As of this writing (Jan, 2020), the TOTAL cryptocurrency market is worth about **600 billion** ($0.6 Trillion)
+- As of this writing (Jan, 2020), the TOTAL cryptocurrency market is worth about **800 billion** ($0.8 Trillion)
 
 - It doesn't matter what you or I think of cryptocurrency, or even if it's a good or bad idea--if people _think_ its a good place to store some of their wealth, some of them will. It's easier to get and store than gold and silver, and (currently) appears to offer much higher potential returns.
 
