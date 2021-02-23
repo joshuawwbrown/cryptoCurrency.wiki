@@ -44,7 +44,7 @@ _Summary: cryptocurrencies are like PayPal, or like stocks or bonds that you tra
 
 Betting on this "savings" effect is my **totally boring speculation**. Unlike Dollars or Euros, we know pretty accurately how many "coins" will be available for each of the major existing cryptocurrencies in 24 months. By dividing the projected total market cap by the projected distribution and future number of each type of coin, I can make some ballpark guesses about the future prices of the major cryptocurrencies.
 
-_Summary: The total combined value of all cryptocurrencies will probably eventually go up to 2 USD as people use them to stash some of their savings. Even though BitCoin has already gone up a lot, you probably haven't missed out! It's plausible for it to go up more--as much as 2x more! Other currencies have much more room to grow._
+_Summary: The total combined value of all cryptocurrencies will probably eventually go up to 2 Trillion USD as people use them to stash some of their savings. Even though BitCoin has already gone up a lot, you probably haven't missed out! It's plausible for it to go up more--as much as 2x more! Other currencies have much more room to grow._
 
 ## What should I buy?
 
@@ -54,11 +54,13 @@ In the crypto race, the winner can change over time. The three top currencies I 
 
 - Ethereum (**ETH**) - A newer, high tech cryptocurrency that is currently in second place but that could end up in first place. It has lots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it the most upside of any coin. It could become the first place runner in the future.
 
-- Bitcoin Cash (**BCC**) - A higher tech version of bitcoin. This was created by "forking" the existing bitcoin block chain. It possible that BCC could even displace ETH or BTC as the front-runner in crypto-currency. it can't do everything that ETH can, but it can handle a lot more transactions than BTC. It was just added to Coinbase, resulting in a huge spike in adoption and a corresponding increase in its value.
+**Note: I used to like Litecoin and BitcoinCash (different than Bitcoin) but I do not think either one will end up in 3rd place by market cap! I removed this section where I talked about LTC and BCC! **
 
-- Litecoin (**LTC**) - The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
+- Bitcoin Cash (**BCC**) - **DEPRECATED**  My former take was: A higher tech version of bitcoin. This was created by "forking" the existing bitcoin block chain. It possible that BCC could even displace ETH or BTC as the front-runner in crypto-currency. it can't do everything that ETH can, but it can handle a lot more transactions than BTC. It was just added to Coinbase, resulting in a huge spike in adoption and a corresponding increase in its value.
 
-_Summary: The most popular currencies are BTC, ETH, BCC, and LTC._
+- Litecoin (**LTC**) - **DEPRECATED**  My former take was: The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
+
+_Summary: The most popular currencies are BTC, and ETH, and my guess at contenders for third place are currently (as of Feb 2021 Cardano and Polkadot.)
 
 ## How do I get some?
 
@@ -70,7 +72,7 @@ _Summary: If you want some cryptocurrency, you just buy it._
 
 I think the easiest and safest way to buy these top 3  cryptocurrencies is **CoinBase**. It's a US based cryptocurrency purchase and storage service seems very legit. I have used it a bunch. Once you are a verified customer there, you can buy through their system at market price, instantly. They have a weekly and daily purchase limit, and that limit goes up after you make your first transactions.
 
-Now, I want to disclose: If you sign up for CoinBase using my link and buy at least $100 of any cryptocurrency, you and I **each** get $10 of free BTC. If _you_ had written this nice guide for _me_, I would use your _link_, and you can do the same for me, but that's up to you and you're not obligated. I picked CoinBase because I think it's really good, and the fact that it offers offer this little referral reward is just a cute bonus. What's most important is that if you want to buy soem crypto currency, **you** are able to get it quickly and easily.
+Now, I want to disclose: If you sign up for CoinBase using my link and buy at least $100 of any cryptocurrency, you and I **each** get $10 of free BTC. If _you_ had written this nice guide for _me_, I would use your _link_, and you can do the same for me, but that's up to you and you're not obligated. I picked CoinBase because I think it's really good, and the fact that it offers offer this little referral reward is just a cute bonus. What's most important is that if you want to buy some crypto currency, **you** are able to get it quickly and easily.
 
 ### Sign up
 
@@ -105,12 +107,14 @@ For now, you don’t need to do any trading, you can just buy some of the three 
 
 I figure out what my budget is: $50, $100, $1000? More? Now I split them between the top three. Right now I use this split:
 
+Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets!
+
 | Coin | Allocation |
 | --- | --- |
 | **Bitcoin (BTC)** | 20% |
 | **Ethereum (ETH)*** | 30% |
-| **Bitcon Cash (BCC)** | 30% |
-| **LiteCoin (LTC)** | 20% |
+| **Polkadot (DOT)** | 30% |
+| **Cardano (AD)** | 20% |
 
 What I currently do:
 
@@ -126,7 +130,7 @@ If you want to get in on this cryptocurrency thing, don't procrastinate! Stock-m
 
 ## Disclaimer
 
-The risk of loss is real. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down. Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control! 
+The risk of loss is real. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down! I lost all or most of bitcoins both times! Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control! 
 
 This material is for informational purposes only. It is NOT legal or financial advice. It's just a summary of why I decided to buy cryptocurrency, what it is, and HOW to buy some. I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. I don't make any guarantee or other promise as to any results you will get from buying cryptocurrency or using Coinbase. I disclaim any and all liability in the event any of my information, commentary, analysis, opinions, advice and/or recommendations prove to be inaccurate, incomplete or unreliable, or result in any investment or other losses.
 
