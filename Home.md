@@ -54,7 +54,7 @@ In the crypto race, the winner can change over time. The three top currencies I 
 
 - Ethereum (**ETH**) - A newer, high tech cryptocurrency that is currently in second place but that could end up in first place. It has lots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it the most upside of any coin. It could become the first place runner in the future.
 
-**Note: I used to like Litecoin and BitcoinCash (different than Bitcoin) but I do not think either one will end up in 3rd place by market cap! I removed this section where I talked about LTC and BCC! **
+**Note: I used to like Litecoin and BitcoinCash (different than Bitcoin) but I do not think either one will end up in 3rd place by market cap! I left this section where I talked about LTC and BCC so that you can see what I thought about them 3 years ago. You can skip these two!**
 
 - Bitcoin Cash (**BCC**) - **DEPRECATED**  My former take was: A higher tech version of bitcoin. This was created by "forking" the existing bitcoin block chain. It possible that BCC could even displace ETH or BTC as the front-runner in crypto-currency. it can't do everything that ETH can, but it can handle a lot more transactions than BTC. It was just added to Coinbase, resulting in a huge spike in adoption and a corresponding increase in its value.
 
@@ -107,14 +107,14 @@ For now, you don’t need to do any trading, you can just buy some of the three 
 
 I figure out what my budget is: $50, $100, $1000? More? Now I split them between the top three. Right now I use this split:
 
-Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets!
+**Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets to ADA and DOT!**
 
 | Coin | Allocation |
 | --- | --- |
 | **Bitcoin (BTC)** | 20% |
 | **Ethereum (ETH)*** | 30% |
 | **Polkadot (DOT)** | 30% |
-| **Cardano (AD)** | 20% |
+| **Cardano (ADA)** | 20% |
 
 What I currently do:
 
