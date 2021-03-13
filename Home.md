@@ -24,7 +24,7 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 - Some cryptocurrencies have other cool features that allow them to do more than just transfer or store value, which is another reason people are exited about them. This document doesn't go into details on this. It focuses on the most basic and obvious reasons to invest in cryptocurrency in general.
 
-_Summary: cryptocurrencies are like PayPal, or like stocks or bonds that you trade online. They store and trade financial wealth._
+_Summary: cryptocurrencies are like PayPal, or like commodities. They can store and trade financial wealth. How much they are worth is up for discussion, but the current combined value of all of them is at least 1 Trillion USD, and approaching 2T_
 
 ## Why do I think it will increase in value?
 
@@ -60,7 +60,7 @@ In the crypto race, the winner can change over time. The three top currencies I 
 
 - Litecoin (**LTC**) - **DEPRECATED**  My former take was: The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
 
-_Summary: The most popular currencies are BTC, and ETH, and my guess at contenders for third place are currently (as of Feb 2021 Cardano and Polkadot.)
+_Summary: The most popular currencies are BTC, and ETH, and my guess at contenders for third place are currently (as of Feb 2021 Cardano and Polkadot.)_
 
 ## How do I get some?
 
@@ -72,7 +72,7 @@ _Summary: If you want some cryptocurrency, you just buy it._
 
 I think the easiest and safest way to buy these top 3  cryptocurrencies is **CoinBase**. It's a US based cryptocurrency purchase and storage service seems very legit. I have used it a bunch. Once you are a verified customer there, you can buy through their system at market price, instantly. They have a weekly and daily purchase limit, and that limit goes up after you make your first transactions.
 
-Now, I want to disclose: If you sign up for CoinBase using my link and buy at least $100 of any cryptocurrency, you and I **each** get $10 of free BTC. If _you_ had written this nice guide for _me_, I would use your _link_, and you can do the same for me, but that's up to you and you're not obligated. I picked CoinBase because I think it's really good, and the fact that it offers offer this little referral reward is just a cute bonus. What's most important is that if you want to buy some crypto currency, **you** are able to get it quickly and easily.
+Now, I want to disclose: If you sign up for CoinBase using my link and buy at least $100 of any cryptocurrency, you and I **each** get $10 of free BTC. It's up to you and you're not obligated. I picked CoinBase because I think it's really good, and the fact that it offers offer this little referral reward is just a cute bonus. What's most important is that if you want to buy some crypto currency, **you** are able to get it quickly and easily. I truly don't care if you use my referral link or not.
 
 ### Sign up
 
@@ -93,9 +93,9 @@ How to sign up for Coinbase:
 
 - Enable 2-factor authorization for your account. To add google auth, get the google auth app on your phone and then follow the instructions in CoinBase to add "2 Factor Auth".
 
-- NEVER click on a link in an email to log in to your CoinBase account! Always type in the url yourself, or bookmark it on your browser. When you go to the site, check the URL to make sure it is the real Coinbase domain (coinbase.com).
+- Don't click on a link in a random text or to log in to your CoinBase account. Always type in the url yourself, or bookmark it on your browser. When you go to the site by clicking in the "verify this device" email, check the URL to make sure it is the real Coinbase domain (coinbase.com).
 
-Remember: Your crypto coins could become very valuable and you don’t want them stolen! Someone with your password and your phone could steal them!
+Remember: Your crypto coins could become very valuable and you don’t want them stolen! Someone with your password and your phone can steal them!
 
 ### Buys
 
@@ -103,11 +103,11 @@ For now, you don’t need to do any trading, you can just buy some of the three 
 
 - You can buy in dollar amounts. Unlike stocks, you can buy partial shares. You can buy as little as a dollar worth of each cryptocurrency.
 
-- Coinbase only lets you buy and sell these top three currencies, so you can't easily go wrong!
+- Coinbase now lets you buy and sell lots of currencies outside just the top three. It also has a trading platform if you are into that.
 
-I figure out what my budget is: $50, $100, $1000? More? Now I split them between the top three. Right now I use this split:
+I figure out what my budget is: $50, $100, $1000? Now I split them between the top three. Right now I use this split:
 
-**Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets to ADA and DOT!**
+**Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets to ADA and DOT, !**
 
 | Coin | Allocation |
 | --- | --- |
