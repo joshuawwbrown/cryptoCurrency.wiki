@@ -4,7 +4,7 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 ## What is it?
 
-- **BitCoin** (BTC) is the most famous Cryptocurrency, but there are others, too. The top ten are currently worth over $800 Billion (USD) (as of Jan 2020)
+- **BitCoin** (BTC) is the most famous Cryptocurrency, but there are others, too. The top ten are currently worth over $1.5 Trillion (USD) (as of April 2021)
 
 - Each cryptocurrency is digital cash--similar to PayPal or the Visa or Mastercard network—but instead of being controlled by a country or bank, it’s controlled democratically. Through a complicated process, the "miners" who provide the network receive a small fee for each transaction they help process. Anyone can be a miner if the y follow the rules. Miners who don't follow the rules don't get paid.
 
