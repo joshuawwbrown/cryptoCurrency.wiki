@@ -6,15 +6,17 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 - **BitCoin** (BTC) is the most famous Cryptocurrency, but there are others, too. The top ten are currently worth over $800 Billion (USD) (as of Jan 2020)
 
-- Each cryptocurrency is digital cash--similar to PayPal or the Visa or Mastercard network—but instead of being controlled by a country or bank, it’s controlled democratically. Through a complicated process, the "miners" who provide the encryption receive a small fee for each transaction they help process.
+- Each cryptocurrency is digital cash--similar to PayPal or the Visa or Mastercard network—but instead of being controlled by a country or bank, it’s controlled democratically. Through a complicated process, the "miners" who provide the network receive a small fee for each transaction they help process. Anyone can be a miner if the y follow the rules. Miners who don't follow the rules don't get paid.
 
-- Unlike PayPal, most cryptocurrencies are not controlled by a particular company-—they are controlled by everyone, with the rules for each currency declared in advance. Thousands of "miners" around the world participate in encrypting data to enable the transactions, but no individual miner can change or fake a transaction.
+- Unlike PayPal, most cryptocurrencies are not controlled by a particular company-—they are controlled by everyone, with the rules for each currency declared in advance. Thousands of "miners" around the world participate in encrypting data to enable the transactions, but no individual miner can change or create a fraudulent transaction.
 
-- Every single cryptocurrency transaction is recorded, permanently and publicly in a giant public ledger called the "**Block Chain**"--but there is privacy because the owner of each “account” is anonymous. This provides a new combination of anonymity and transparency that banks don't offer. Everyone can see ALL the transactions, even if they don't know who those transactions are for. The block chain is a permanent record of every transaction, ever.
+- Every single cryptocurrency transaction is recorded, permanently and publicly in a giant public ledger called a "**Block Chain**"--but the owner of each “account” is anonymous, and anyone can open a new account with zero balance on their own, with no prior approval. This provides a new combination of access and transparency that banks don't offer. Everyone can see ALL the transactions, even if they don't know who those transactions are for. The block chain is a permanent record of every transaction, ever.
 
 ## Why is it valuable
 
 - Cryptocurrency can be used like PayPal, to trade for goods and services online or offline. You can buy things from Amazon or Overstock with BitCoin.
+
+- SOME cryptocurrencies do a lot more than replace PayPal or VISA. Ethereum and Cardano, for example, are designed to replace entire financial systems, including lending, insurance, stock markets, treasuries, and more. They offer a new infrastructure for secure public databases--and that includes records as well as money.
 
 - Cryptocurrency can be used like gold or silver or savings bonds, to store wealth.
 
@@ -28,31 +30,37 @@ _Summary: cryptocurrencies are like PayPal, or like commodities. They can store 
 
 ## Why do I think it will increase in value?
 
-- There is globally over 100 Trillion USD in "semi liquid" wealth:, i.e. gold, silver, savings bonds, etc
+- Primarily, the advantages offered by cryptocurrencies (decentralization, universal access, improved security) will likely lead to wider adoption. As more and more people understand the benefits of cryptocurrency, it will probably grow.
 
-- Negative economic events make people question government backed currency or the stock market just a little, and a few people move a little of their USD, US savings bonds, gold, Yuan, Euro into cryptocurrencies. They are not trying to "make money"--just store it, like a savings account.
+- There is globally over 100 Trillion USD in "semi liquid" wealth: i.e. gold, silver, savings bonds, etc.
+
+- Various economic events lead people to diversify their holdings, and so over time a few people move a little of their USD, US savings bonds, gold, Yuan, Euro into cryptocurrencies. They are not trying to "make money"--just store it, like a savings account.
 
 - Some people also invest in cryptocurrencies because of the excitement and potential upside (speculation). New services that allow people to purchase, trade, or speculate on cryptocurrencies are launching regularly. So far these people have driven much of the market.
 
-- As of this writing (Jan, 2020), the TOTAL cryptocurrency market is worth about **800 billion** ($0.8 Trillion)
+- As of this writing (March, 2021), the TOTAL cryptocurrency market is well over 1 Trillion dollars and approaching 2 Trillion. For comparison, the current market cap of Apple Computer, Inc is 2.25 Trillion.
 
-- It doesn't matter what you or I think of cryptocurrency, or even if it's a good or bad idea--if people _think_ its a good place to store some of their wealth, some of them will. It's easier to get and store than gold and silver, and (currently) appears to offer much higher potential returns.
+- It doesn't matter what you or I think of cryptocurrency, or even if it's a good or bad idea--if people _think_ it's a good place to store some of their wealth, some of them will. It's easier to get and store than gold and silver, and (currently) appears to offer much higher potential returns.
 
-- My best well researched guess is that these factors (savings and speculation) will increase the value of the total cryptocurrency market to $1 Trillion in the next 2 years. This money will come from some of the money that would otherwise be invested into savings accounts, bonds, precious metals, the stock market, etc. That total investment won't be spread out evenly--most of it will be concentrated in the most popular currencies.
+- My best well researched guess is that these factors (savings and speculation) will increase the value of the total cryptocurrency market to over $2 Trillion in the next 2 years. This money will come from some of the money that would otherwise be invested into savings accounts, bonds, precious metals, the stock market, etc. That total investment won't be spread out evenly--most of it will be concentrated in the most popular currencies.
 
-- It could go up even more as it becomes even more useful, but this is a conservative view based _just_ on people buying cryptocurrency as "savings". Gold and silver account for over 7% of "stored wealth". Its very plausible that 2% of the world's wealth will be stored in cryptocurrency in the next few years,
+- It could go up even more as it becomes even more useful, but this is a conservative view based _just_ on people mostly buying cryptocurrency as a speculation with some of the their savings. Gold and silver account for over 7% of "stored wealth". It's very plausible that 2% of the world's wealth will be stored in cryptocurrency in the next few years.
 
-Betting on this "savings" effect is my **totally boring speculation**. Unlike Dollars or Euros, we know pretty accurately how many "coins" will be available for each of the major existing cryptocurrencies in 24 months. By dividing the projected total market cap by the projected distribution and future number of each type of coin, I can make some ballpark guesses about the future prices of the major cryptocurrencies.
+Betting on this "savings" effect is my **totally boring speculation**. Unlike Dollars or Euros, we know pretty accurately how many "coins" will be available for each of the major existing cryptocurrencies in 24 months. By dividing the projected total market caps by the projected distribution and future number of each type of coin, I can make some ballpark guesses about the future prices of the major cryptocurrencies.
 
-_Summary: The total combined value of all cryptocurrencies will probably eventually go up to 2 Trillion USD as people use them to stash some of their savings. Even though BitCoin has already gone up a lot, you probably haven't missed out! It's plausible for it to go up more--as much as 2x more! Other currencies have much more room to grow._
+_Summary: The total combined value of all cryptocurrencies will probably eventually go up to 2 Trillion USD as people speculate on future value. Even though BitCoin has already gone up a lot, you probably haven't missed out. It's plausible for it to go up more--as much as 2x more. Other currencies have much MORE room to grow and probably offer even better yields._
 
 ## What should I buy?
 
 In the crypto race, the winner can change over time. The three top currencies I am investing in are the three with the most market capitalization. Here's who winning now:
 
-- Bitcoin (**BTC**) - The oldest and most popular cryptocurrency. I guess this will end up at around $30k-$50k/coin, making it STILL a great bet, even at 10k per coin. It also most likely to "fork", meaning people who own BTC may suddenly become owners of new kinds of currency, for free. But those forks add risk, as well.
+- Bitcoin (**BTC**) - The oldest and most popular cryptocurrency. I guess this will end up at around $100k/coin, making it STILL a great bet, even at 50k per coin. It alss likely to continue to "fork", meaning people who own BTC may suddenly become owners of new kinds of currency, for free. But those forks add risk, as well. BTC has the most "mindshare" in the market and the biggest total market cap, so it has the most stability.
 
-- Ethereum (**ETH**) - A newer, high tech cryptocurrency that is currently in second place but that could end up in first place. It has lots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it the most upside of any coin. It could become the first place runner in the future.
+- Ethereum (**ETH**) - A newer, higher tech cryptocurrency that is currently in second place but that could possibly end up in first place. It has lots of exciting features (for finance and business nerds) - My guess is this will end up at around $10k/coin, giving it more uside than BTC. It could become the first place runner in the future.
+
+- Polkadot (**DOT**) - Polkadot enables cross-blockchain asset transfers -- ie it lets you do transactions in non-matching assets. Its pretty cool, and it has long-term utility. 
+
+- Cardana (**ADA**) - The first block-chain to be founded on peer-reviewed research. It was started by the co-founder of Ethereum. It's a proof-of-stake network, so it's massively more energy efficient (and cost efficient) than many competitor. It is growing fast and I personally think it's the best long-term bet.
 
 **Note: I used to like Litecoin and BitcoinCash (different than Bitcoin) but I do not think either one will end up in 3rd place by market cap! I left this section where I talked about LTC and BCC so that you can see what I thought about them 3 years ago. You can skip these two!**
 
@@ -61,6 +69,20 @@ In the crypto race, the winner can change over time. The three top currencies I 
 - Litecoin (**LTC**) - **DEPRECATED**  My former take was: The third most popular currency and a high-tech challenger to BitCoin. I guess this will end up around $300/coin, giving it the potential for some very solid gains. BUT it also could trade places with ETH or even BTC, because it is simple and stable with solid tech behind it.
 
 _Summary: The most popular currencies are BTC, and ETH, and my guess at contenders for third place are currently (as of Feb 2021 Cardano and Polkadot.)_
+
+## Losers
+
+Some coins are not cool--which is to say they have a flaw or they don't follow all the rules and therefor do not behave like the others. Here's my list of a few popular coins that are flawed, and why:
+
+* XRP (ripple) - It's a niche crytocurrency controlled by a central bank. It's not a good long-term speculation.
+
+* BNB (binance) - it's a coin created by the Chinese cryptocurrency exchange, binance.com (or bninace.us for those in the sates). It's useful because when you use it to pay trading fees on binance, you get a 50% discount. I don't know if it is a good long-term bet. It might be but it's not on my _hot_ list.
+
+* USDT (tether) - supposed to be tethered to an exchange rate of $1, but the underlying company is suspicious, and the value of USDT will never go about $1. No point in holding this.
+
+* DOGE (dogecoin) - Unlike other crypto, there's no cap on how much or how fast DOGE can be mined. So every time it goes up to fifty cents, people just mine it and sell it until the price goes back down. No point in buying it if it's at or above $0.05 (five cents). I buy some every time it drops to a penny, but I sell it as soon as it peaks. dogecoin was started as a joke, and it has deep flaw and is not a good investment!
+
+
 
 ## How do I get some?
 
@@ -112,11 +134,11 @@ I figure out what my budget is: $50, $100, $1000? Now I split them between the t
 | Coin | Allocation |
 | --- | --- |
 | **Bitcoin (BTC)** | 20% |
-| **Ethereum (ETH)*** | 30% |
+| **Ethereum (ETH)*** | 20% |
+| **Cardano (ADA)** | 30% |
 | **Polkadot (DOT)** | 30% |
-| **Cardano (ADA)** | 20% |
 
-What I currently do:
+What I currently buy:
 
 - I always buy in Dollar or Euro amounts, that way as the value of a given coin drops, I buy a little more, and as its value goes up, I buy a little less.
 
@@ -130,12 +152,9 @@ If you want to get in on this cryptocurrency thing, don't procrastinate! Stock-m
 
 ## Disclaimer
 
-The risk of loss is real. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down! I lost all or most of bitcoins both times! Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control! 
+The risk of loss is **real**. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down! I lost all or most of bitcoins both times! Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control! 
 
-This material is for informational purposes only. It is NOT legal or financial advice. It's just a summary of why I decided to buy cryptocurrency, what it is, and HOW to buy some. I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. I don't make any guarantee or other promise as to any results you will get from buying cryptocurrency or using Coinbase. I disclaim any and all liability in the event any of my information, commentary, analysis, opinions, advice and/or recommendations prove to be inaccurate, incomplete or unreliable, or result in any investment or other losses.
-
-
-
+This material is for informational purposes only. Nobody paid me or compensated me to write this. It is NOT legal or financial advice. It's just a summary of why I decided to buy cryptocurrency, what it is, and HOW I bought some. I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. I don't make any guarantee or other promise as to any results you will get from buying cryptocurrency or using Coinbase. I disclaim any and all liability in the event any of my information, commentary, analysis, opinions, advice and/or recommendations prove to be inaccurate, incomplete or unreliable, or result in any investment or other losses.
 
 
 
