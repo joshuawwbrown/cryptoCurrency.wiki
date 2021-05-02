@@ -24,7 +24,7 @@ This is a short guide to what it is, why it's valuable, and how to get some.
 
 - You can buy, sell, and trade cryptocurrency online just like stocks or options. Buying BitCoin is about as easy as transferring money from your checking to your savings account.
 
-- Some cryptocurrencies have other cool features that allow them to do more than just transfer or store value, which is another reason people are exited about them. This document doesn't go into details on this. It focuses on the most basic and obvious reasons to invest in cryptocurrency in general.
+- Some cryptocurrencies have other cool features that allow them to do more than just transfer or store value, which is another reason people are excited about them. This document doesn't go into details on this. It focuses on the most basic and obvious reasons to invest in cryptocurrency in general.
 
 _Summary: cryptocurrencies are like PayPal, or like commodities. They can store and trade financial wealth. How much they are worth is up for discussion, but the current combined value of all of them is at least 1 Trillion USD, and approaching 2T_
 
@@ -60,7 +60,7 @@ In the crypto race, the winner can change over time. The three top currencies I 
 
 - Polkadot (**DOT**) - Polkadot enables cross-blockchain asset transfers -- ie it lets you do transactions in non-matching assets. Its pretty cool, and it has long-term utility. 
 
-- Cardana (**ADA**) - The first block-chain to be founded on peer-reviewed research. It was started by the co-founder of Ethereum. It's a proof-of-stake network, so it's massively more energy efficient (and cost efficient) than many competitor. It is growing fast and I personally think it's the best long-term bet.
+- Cardano (**ADA**) - The first block-chain to be founded on peer-reviewed research. It was started by the co-founder of Ethereum. It's a proof-of-stake network, so it's massively more energy efficient (and cost efficient) than many competitor. It is growing fast and I personally think it's the best long-term bet.
 
 **Note: I used to like Litecoin and BitcoinCash (different than Bitcoin) but I do not think either one will end up in 3rd place by market cap! I left this section where I talked about LTC and BCC so that you can see what I thought about them 3 years ago. You can skip these two!**
 
