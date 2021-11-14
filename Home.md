@@ -76,12 +76,9 @@ Some coins are not cool--which is to say they have a flaw or they don't follow a
 
 * XRP (ripple) - It's a niche crytocurrency controlled by a central bank. It's not a good long-term speculation.
 
-* BNB (binance) - it's a coin created by the Chinese cryptocurrency exchange, binance.com (or bninace.us for those in the sates). It's useful because when you use it to pay trading fees on binance, you get a 50% discount. I don't know if it is a good long-term bet. It might be but it's not on my _hot_ list.
+* USDT (tether) - supposed to be tethered to an exchange rate of $1, but the underlying company is suspicious, and the value of USDT will never go about $1. No point in holding this--its max value is a dollar. 
 
-* USDT (tether) - supposed to be tethered to an exchange rate of $1, but the underlying company is suspicious, and the value of USDT will never go about $1. No point in holding this.
-
-* DOGE (dogecoin) - Unlike other crypto, there's no cap on how much or how fast DOGE can be mined. So every time it goes up to fifty cents, people just mine it and sell it until the price goes back down. No point in buying it if it's at or above $0.05 (five cents). I buy some every time it drops to a penny, but I sell it as soon as it peaks. dogecoin was started as a joke, and it has deep flaw and is not a good investment!
-
+* DOGE (dogecoin) - Dogecoin was started as a joke, but it's a real cryptocurrency. It doesn't have a real community adding features to it, so it's not a really strategic investment. There are much better long term investments.
 
 
 ## How do I get some?
@@ -129,14 +126,15 @@ For now, you don’t need to do any trading, you can just buy some of the three 
 
 I figure out what my budget is: $50, $100, $1000? Now I split them between the top three. Right now I use this split:
 
-**Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets to ADA and DOT, !**
+**Note: I no longer buy Bitcoin Cash or LiteCoin! As of 2021 I have changed my speculative bets to ADA, DOT SOL!**
 
 | Coin | Allocation |
 | --- | --- |
 | **Bitcoin (BTC)** | 20% |
 | **Ethereum (ETH)*** | 20% |
-| **Cardano (ADA)** | 30% |
-| **Polkadot (DOT)** | 30% |
+| **Cardano (ADA)** | 20% |
+| **Polkadot (DOT)** | 20% |
+| **Solano (SOL)** | 20% |
 
 What I currently buy:
 
@@ -152,7 +150,7 @@ If you want to get in on this cryptocurrency thing, don't procrastinate! Stock-m
 
 ## Disclaimer
 
-The risk of loss is **real**. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down! I lost all or most of bitcoins both times! Just like cash, gold, or stocks, cyrptocurrency can be stolen or destroyed by things beyond your control! 
+The risk of loss is **real**. I lost cryptocurrency when MtGox was hacked and when Cryptsy was hacked and shut down! I lost all or most of bitcoins both times! Just like cash, gold, or stocks, cryptocurrency can be stolen or destroyed by things beyond your control! 
 
 This material is for informational purposes only. Nobody paid me or compensated me to write this. It is NOT legal or financial advice. It's just a summary of why I decided to buy cryptocurrency, what it is, and HOW I bought some. I am not an investment expert and I assume ZERO responsibility for your financial gains or losses. I don't make any guarantee or other promise as to any results you will get from buying cryptocurrency or using Coinbase. I disclaim any and all liability in the event any of my information, commentary, analysis, opinions, advice and/or recommendations prove to be inaccurate, incomplete or unreliable, or result in any investment or other losses.
 
